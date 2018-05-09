@@ -1,5 +1,6 @@
 Welcome to the frist wiki!
 #include<stdio.h>
+#include<time.h>
 #include<stdlib.h>
 main()
 {
